@@ -13,10 +13,10 @@ I build production web and mobile products with TypeScript. About 4 years of exp
 
 ## Experience
 
-### Frontend Engineer · Ezenit
+### Full-Stack Software Engineer · Ezenit
 *Spain · Dec 2023 – Present*
 
-Frontend engineer on Cemex’s **ARKIK**, a concrete-industry SaaS built with Angular. Shipped centralized overbooking, a plant capacity copy across a market, and an offer switch that replaced manual plant-by-plant edits. Took part in the ARKIK 4.0 US rollouts. Also built a Cemex logistics portal with React and Laravel. Currently doing AI-assisted AppSec R&D.
+Consultancy engineer across multiple client projects, with 300+ merged PRs. Main project: Cemex's **ARKIK**, a concrete-dispatch SaaS built with Angular. Shipped centralized overbooking, a plant capacity copy across a market, and an offer switch that replaced manual plant-by-plant edits, and took part in the ARKIK 4.0 US rollouts. Also built a Cemex logistics portal (React + Laravel), e-commerce storefronts (React, Magento) and a Python scheduling PoC. Currently doing AI-assisted AppSec R&D.
 
 ### Co-founder & Full-Stack Engineer · RIFT
 
