@@ -1,37 +1,30 @@
-### Hello there! 👋 I'm Pedro Gardim
+# Pedro Gardim
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=pedrogardim&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=tokyonight&locale=en&hide_border=false" height="150" alt="stats graph"  />
-  <img src="https://streak-stats.demolab.com?user=pedrogardim&locale=en&mode=daily&theme=tokyonight&hide_border=false&border_radius=5" height="150" alt="streak graph"  />
-  <!-- <img src="https://github-readme-stats.vercel.app/api/top-langs?username=pedrogardim&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=tokyonight&hide_border=false" height="150" alt="languages graph"  /> -->
-</div>
+**Full-Stack TypeScript Engineer** · São Paulo, Brazil (UTC-3) · Open to remote roles
 
-I'm a dev based on Valencia, Spain, with a passion for solving problems. As I continue on my journey of self-improvement and learning, I've been fortunate enough to co-found and work on some fascinating projects.
+I build production web and mobile products with TypeScript. About 4 years of experience across frontend, backend, and shipping to app stores.
 
-- I founded **[Lightstand](https://lightstand.io/)**, a christian startup focused on building software for the glory of God 🙌.
-- I worked on some cool personal projects such as:
-  - **[Modulab](https://github.com/pedrogardim/modulab)** 🎛️: A modular playground for web components.
-  - **[Musabeat](https://github.com/pedrogardim/musabeat)** 🎶: A web DAW (Digital Audio Workstation).
-<!--
-- and created some projects as:
-  **[GameboyJS](https://github.com/pedrogardim/modulab)** : A iteractive gameboy .
-  -->
+[pedrogardim.com](https://pedrogardim.com) · [LinkedIn](https://www.linkedin.com/in/pedro-gmiranda) · [me@pedrogardim.com](mailto:me@pedrogardim.com)
 
-#### 🤝 Let's Connect!
-Feel free to reach out if you'd like to collaborate or just chat about web development, my projects, or anything tech-related. I'm always open to new opportunities and ideas!
-contact@pedrogardim.com
+## Stack
 
-<!--
-**pedrogardim/pedrogardim** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Core:** TypeScript, React, Angular, Node.js, NestJS, PostgreSQL  
+**Also:** Laravel, Python, Vue 3, .NET
 
-Here are some ideas to get you started:
+## Experience
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Frontend Engineer · Ezenit
+*Spain · Dec 2023 – Present*
+
+Frontend engineer on Cemex’s **ARKIK**, a concrete-industry SaaS built with Angular. Shipped centralized overbooking, a plant capacity copy across a market, and an offer switch that replaced manual plant-by-plant edits. Took part in the ARKIK 4.0 US rollouts. Also built a Cemex logistics portal with React and Laravel. Currently doing AI-assisted AppSec R&D.
+
+### Co-founder & Full-Stack Engineer · RIFT
+
+AI-powered marketing “service-as-software” startup. NestJS and Next.js, with a CI gate requiring 100% test coverage.
+
+## Projects
+
+- **[Bless](https://github.com/pedrogardim/bless)** — Co-founded and built a Christian community app (React Native, Node/Fastify, MongoDB). Shipped to the App Store and Google Play; reached ~300 users before it was retired.
+- **[Go&Gospel](https://github.com/pedrogardim/go-and-gospel)** — Solo app connecting volunteers with Christian organizations. Expo/React Native + Supabase, shipped to the stores. NestJS backend prototype: [go-gospel-backend](https://github.com/pedrogardim/go-gospel-backend).
+- **[Musabeat](https://github.com/pedrogardim/musabeat)** — Browser DAW built with React and Tone.js. [Demo](https://musamusicapp-c5d73.web.app).
+- **[Modulab](https://github.com/pedrogardim/modulab)** — Web modular synth.
